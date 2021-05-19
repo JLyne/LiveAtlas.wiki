@@ -1,5 +1,7 @@
 As of 1.0.0, LiveAtlas now supports multiple servers within one instance. This feature is designed to remove the need for maintaining multiple copies of LiveAtlas if you have multiple servers with maps. Configuring multiple servers will add a section within the map dropdown allowing the user to switch between them.
 
+An example of a multi-server configuration can be [found here](https://minecraft.rtgame.co.uk/map)
+
 ![Multiple servers example](https://minecraft.rtgame.co.uk/liveatlas/servers.jpg)
 
 ## How it works
