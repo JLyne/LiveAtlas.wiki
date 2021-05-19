@@ -74,7 +74,11 @@ This subdirectory-based approach was chosen for its relative simplicity and beca
             }
         }
 
-3. Test
+3. Remove the `standalone/config.js` `<script>` tag
+
+   This script is no longer required and should be removed to avoid an unnecessary request
+
+4. Test
 
    Visit the URL you are hosting LiveAtlas at (in our example `http://example.com/map/`) and check everything works correctly. Make sure to test the individual server URLs (`http://example.com/map/survival` and `http://example.com/map/creative` in this case) as well.
 
