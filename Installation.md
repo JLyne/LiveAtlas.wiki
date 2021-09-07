@@ -9,7 +9,7 @@ LiveAtlas is a drop-in replacement for the default Dynmap UI and should work wit
 
 1. [Download the latest release](https://github.com/JLyne/LiveAtlas/releases/latest)
 2. Extract into the `plugins/dynmap/web` folder on your Minecraft server. The existing index.html should be overwritten.
-3. (Recommended) Set index.html as read-only. This will prevent Dynmap overwriting it after every update.
+3. Set index.html as read-only. This will prevent Dynmap overwriting it after every update.
 4. Clear any CDN caches you may have. If you don't know what this means then don't worry about it.
 5. Done.
 
