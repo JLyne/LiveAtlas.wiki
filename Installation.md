@@ -23,7 +23,7 @@ LiveAtlas is a drop-in replacement for the default Dynmap UI and should work wit
 5. Done.
 
 ## Pl3xmap internal webserver installation
-LiveAtlas by default expects a local Dynmap installation, and requires some extra configuration to work with the Pl3xmap internal webserver.
+LiveAtlas by default expects a Dynmap installation, and requires some extra configuration to work with Pl3xmap.
 
 1. [Download the latest release](https://github.com/JLyne/LiveAtlas/releases/latest)
 2. Extract into the `plugins/Pl3xMap/web` folder on your Minecraft server.
