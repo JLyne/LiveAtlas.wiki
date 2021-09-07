@@ -33,6 +33,7 @@ LiveAtlas by default expects a local Dynmap installation, and requires some extr
 3. Open Pl3xmap's config.yml and set `auto-update` to `false`.
   
   This will prevent Pl3xmap overwriting LiveAtlas files.
+
 4. Update `window.liveAtlasConfig` in index.html.
   
    Update the `servers` config to the below:
