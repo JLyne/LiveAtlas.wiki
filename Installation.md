@@ -1,6 +1,6 @@
 The installation process for LiveAtlas varies depending on where you choose to install it.
 
-LiveAtlas will function as a drop-in replacement on the Dynmap internal webserver, and with a little extra configuration on the Pl3xmap internal webserver. However using an external webserver is highly recommended as it offers the most flexibility and compatibility.
+LiveAtlas will function as a drop-in replacement for a single Dynmap installation on an internal or external webserver, and with a little extra configuration for a Pl3xmap installation. Using an external webserver is highly recommended as it offers the most flexibility and compatibility.
 
 If you don't know which guide to follow, you probably want the internal webserver guide for your chosen map plugin.
 
