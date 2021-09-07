@@ -44,7 +44,7 @@ LiveAtlas by default expects a Dynmap installation, and requires some extra conf
             }
         },
   
-   This will configure LiveAtlas to expect a local Pl3xmap installation.
+   This will configure LiveAtlas to expect a Pl3xmap installation.
 
 5. Remove the `standalone/config.js` `<script>` tag from index.html
 
