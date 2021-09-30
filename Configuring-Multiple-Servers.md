@@ -84,7 +84,7 @@ This subdirectory-based approach was chosen for its relative simplicity and beca
                 },
                 pl3xmap: {
                     label: 'Pl3xmap',
-                    pl3xmap: 'http://example.com/pl3xmap'
+                    pl3xmap: 'http://example.com/pl3xmap/'
                 }
             }
         }
