@@ -68,7 +68,7 @@ LiveAtlas is a drop-in replacement for an existing Dynmap installation on an ext
 4. Configure as required
   
    * For a single dynmap installation no additional configuration should be required
-   * For a single Squareap or Pl3xmap installation, continue from step 4 of the [Squaremap/Pl3xmap internal webserver installation](https://github.com/JLyne/LiveAtlas/wiki/Installation#pl3xmap-internal-webserver-installation)
+   * For a single Squareap or Pl3xmap installation, continue from step 4 of the [Squaremap/Pl3xmap internal webserver installation](https://github.com/JLyne/LiveAtlas/wiki/Installation#squaremappl3xmap-internal-webserver-installation)
    * For configuring multiple servers, see [this page](https://github.com/JLyne/LiveAtlas/wiki/Configuring-Multiple-Servers)
 
 5. Clear any CDN caches you may have.
