@@ -39,7 +39,7 @@
 - The `nameplates.enabled`, `show_controls` and `z_index` settings in `player_tracker` are not supported
   - These settings may be supported in a future version of LiveAtlas.
 - The `marker_update_interval` setting is not supported
-  - Marker updates for Squaremap.Pl3xmap are not currently supported in LiveAtlas as both plugins lack a way of identifying specific markers or when they have changed. This means that marker update handling could only be implemented by removing all existing markers and recreating them with the newest marker response. Whilst possible this approach is wasteful and does not scale well, causing browser performance issues at higher marker counts.
+  - Marker updates for Squaremap/Pl3xmap are not currently supported in LiveAtlas as both plugins lack a way of identifying specific markers or when they have changed. This means that marker update handling could only be implemented by removing all existing markers and recreating them with the newest marker response. Whilst possible this approach is wasteful and does not scale well, causing browser performance issues at higher marker counts.
 
 ## Overviewer
  - The `showlocationmarker` setting is not respected
