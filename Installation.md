@@ -69,7 +69,7 @@ LiveAtlas is a drop-in replacement for an existing Dynmap installation on an ext
   
    * For a single Dynmap installation no additional configuration should be required
    * For a single Squaremap or Pl3xmap installation, continue from step 4 of the [Squaremap/Pl3xmap internal webserver installation](https://github.com/JLyne/LiveAtlas/wiki/Installation#squaremappl3xmap-internal-webserver-installation)
-   * For a single Overviewer installation, add the following to `window.liveAtlasConfig` in index.html:
+   * For a single Overviewer installation, add the following to `window.liveAtlasConfig` in index.html, then continue from step 5 of the [Squaremap/Pl3xmap internal webserver installation](https://github.com/JLyne/LiveAtlas/wiki/Installation#squaremappl3xmap-internal-webserver-installation)
 
           servers: {
               overviewer: {
