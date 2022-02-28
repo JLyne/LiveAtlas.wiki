@@ -88,7 +88,7 @@ This subdirectory-based approach was chosen for its relative simplicity and beca
                 },
                 overviewerexample: {
                     label: 'Overviewer Example',
-                    pl3xmap: 'https://example.com/backend/overviewer/'
+                    overviewer: 'https://example.com/backend/overviewer/'
                 }
             }
         }
