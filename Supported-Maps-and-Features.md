@@ -29,7 +29,7 @@
 # Notes
 ## Dynmap
  - The `focuschatballoons` setting for the `chatballoons` component is not supported 
-   - This feature was deemed to be undesirable as it interferes with map navigation
+   - This feature was deemed to be undesirable as it interferes with map navigation.
  - The `sendbutton` setting for the `chatbox` component is not respected
    - The LiveAtlas chatbox always has a send button for improved accessibility.
  - The `sidebarmarkers` component is not respected
