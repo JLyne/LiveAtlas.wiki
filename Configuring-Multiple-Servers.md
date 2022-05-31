@@ -38,24 +38,21 @@ This subdirectory-based approach was chosen for its relative simplicity and beca
 
    Here is a an nginx configuration example which routes requests to non-existant files for `/map/` URLs to LiveAtlas:
 
-        location ~ ^/map/ {
+       location ~ ^/map/ {
             index index.html;
-            try_files $uri /map/index.html;
+            try_files $uri /map/test/index.html;
+       }
 
-            # If you're hosting dynmap's php files in the same folder
-            location ~ \.php$ {
-                fastcgi_split_path_info ^(.+\.php)(/.+)$;
-                fastcgi_pass unix:/run/php/php7.4-fpm.sock;
-                fastcgi_index index.php;
-                include /etc/nginx/fastcgi_params;
-                fastcgi_param SCRIPT_FILENAME $request_filename;
-           }
+       # If you're hosting dynmap's php files in the same folder
+       location ~ ^/map/.*\.php$ {
+            fastcgi_split_path_info ^(.+\.php)(/.+)$;
+            fastcgi_pass unix:/run/php/php7.4-fpm.sock;
+            fastcgi_index index.php;
+            include /etc/nginx/fastcgi_params;
+            fastcgi_param SCRIPT_FILENAME $request_filename;
        }
 
     An apache example, which should be in an .htaccess file within `/map`:
-
-        RewriteEngine On 
-        RewriteCond %{REQUEST_FILENAME} !-d
 
         FallbackResource /index.html
  
