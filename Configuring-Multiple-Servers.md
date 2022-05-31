@@ -52,7 +52,7 @@ This subdirectory-based approach was chosen for its relative simplicity and beca
             fastcgi_param SCRIPT_FILENAME $request_filename;
        }
 
-    An apache example, which should be in an .htaccess file within `/map`:
+    An apache example, which should be in an .htaccess file within `/map/`:
 
         FallbackResource /index.html
  
