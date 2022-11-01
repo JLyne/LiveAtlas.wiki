@@ -40,7 +40,7 @@ This subdirectory-based approach was chosen for its relative simplicity and beca
 
        location ~ ^/map/ {
             index index.html;
-            try_files $uri /map/test/index.html;
+            try_files $uri /map/index.html;
        }
 
        # If you're hosting dynmap's php files in the same folder
